@@ -1,0 +1,20 @@
+# Build outputs
+/build/
+**/target/
+
+# Local PostgreSQL cluster and logs
+/database/data/
+/database/postgres.log
+
+# IDE and Maven caches
+/.idea/
+/.m2repository/
+
+# Distribution package, runtime logs and auto-downloaded tools
+/dist/
+/logs/
+/.entorno/
+
+# OS files
+Thumbs.db
+Desktop.ini
